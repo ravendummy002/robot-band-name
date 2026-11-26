@@ -12,7 +12,7 @@ One name for a band made of robots: DJ Roomba and the Dust Bunnies — a band wh
 node main.ts
 ```
 
-Writes the name to `/output/entry.txt` (31 characters, one line, deterministic).
+Writes the name to `/output/entry.txt` (30 characters, one line, deterministic).
 
 ---
 
